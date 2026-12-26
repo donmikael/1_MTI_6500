@@ -21,7 +21,7 @@ Program execution procedure:
 
 7. From the terminal, navigate to the << 1_MTI-6500 >> directory. For example: cd C:\1_MTI_6500 .
 
-8. Run the << main.py >> program using the following command: " python main.py " 
+8. Run either the << main_out.py >> program using the following command: " python main_out.py " to display the drone's actual flight path only or << main_in_out.py >> program using the following command: " python main_in_out.py " to display both the drone's initially planned flight path versus actual flight path.  
 
 9. Choose one of 6 flight scenarios for which you want to imulate and analyze the performance of the drone model.
 
